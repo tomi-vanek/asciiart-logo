@@ -3,6 +3,7 @@
     "version": "0.2.7",
     "description": "Splashscreen in text console with logo from ASCII characters",
     "main": "./logo.js",
+    "types": "index.d.ts",
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1"
     },
